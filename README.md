@@ -20,4 +20,8 @@ Latch downloads `releases/latest/download/latest.json`, verifies its signature w
 minisign -Vm latch-setup-<version>.exe -P <public key below>
 ```
 
-Public key: published here with the first release.
+Public key (Ed25519, key id 6520059EABB4C43A):
+
+```
+RWQ6xLSrngUgZepey0c4zHlR9yGtrBi6PY7EEbTALwlXyE2ghgwiG1FY
+```
